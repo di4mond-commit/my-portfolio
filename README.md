@@ -3,8 +3,7 @@
 Welcome to my personal portfolio! This repository contains my projects, backend-focused builds, and web development experiments.
 
 ## 🚀 Live Site
-[Visit the Portfolio](https://diamond-portfolio.pxxl.click)
-
+[Visit the Portfolio](https://di4mond-commit.github.io/my-portfolio/)
 ## 🛠️ Technologies Used
 - **Frontend:** HTML, CSS, TailwindCSS
 
